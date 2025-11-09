@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "784493840436",
+    "project_id": "cardwhisper-48bcc",
+    "storage_bucket": "cardwhisper-48bcc.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:784493840436:android:3565264fcbe0e36c8c2261",
+        "android_client_info": {
+          "package_name": "com.example.card_application"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCfJ6Hw4IGMwcXXnPRasRdSX-4AUsj-wsw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
